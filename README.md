@@ -2,58 +2,26 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
 
-## Development server
+Aplicación web sobre la gestión de productos y categorías el cual usa lo mejor de angular y otras tecnologías como:
 
-To start a local development server, run:
+- **Inyección de Dependencias**
+- **Standalone Components**
+- **PrimeNG**
+- **Angular Material**
+- **HTTP Client**
+- **Routing**
+- **rxjs**
+- **Guards**
+- **Interceptors**
 
-```bash
-ng serve
-```
+Para ejecutar la aplicación sigue los siguientes pasos:
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+1. Ejecuta el comando `npm i` para reconstruir los `node_modules`
+2. Configura las variables del archivo `environment.ts`, en caso de estar en desarrollo configura las del archivo ``environment.development.ts`
+3. Inicia la aplicación con el comando `npm start`
+4. Accede a `http://localhost:4200`
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Notas
+- Se debe tener instalado **Node.js** para ejecutar los comandos `npm`
+- Se requiere correr el **Proyecto Técnico Backend** antes de ejecutar este proyecto
+- Ejecuta los comandos dentro de la carpeta del proyecto
